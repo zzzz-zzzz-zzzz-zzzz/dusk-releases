@@ -1,12 +1,12 @@
 {
   "format":   1,
-  "revision": 69,
+  "revision": 70,
   "files": [
     {
       "path":   "bin/[Dusk - Client].jar",
-      "size":   8978262,
-      "sha256": "8cd1146bfa0040ed51cb791443563ef5b34ac38d83e304a652f484fdb118045e",
-      "urls":   ["https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v69/Dusk-Client.jar", "https://zzzz-zzzz-zzzz-zzzz.github.io/dusk-releases/latest/Dusk-Client.jar"]
+      "size":   8988078,
+      "sha256": "918a1ab08afa2646b61c869ba0b9616486edfcddcd9b4ea55986e03d731cd493",
+      "urls":   ["https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v70/Dusk-Client.jar", "https://zzzz-zzzz-zzzz-zzzz.github.io/dusk-releases/latest/Dusk-Client.jar"]
     },
 
     {
