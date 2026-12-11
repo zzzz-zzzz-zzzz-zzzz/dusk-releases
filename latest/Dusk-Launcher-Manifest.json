@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "release": 70,
+  "release": 71,
   "windows": {
     "urls": [
-      "https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v70/Dusk-Launcher.exe",
+      "https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v71/Dusk-Launcher.exe",
       "https://zzzz-zzzz-zzzz-zzzz.github.io/dusk-releases/latest/Dusk-Launcher.exe"
     ],
-    "size": 1720320,
-    "sha256": "11aa5ff1853212dbe821b0ce70a39eed5451f41a9f38631b508fc8800a1e31bd"
+    "size": 1720832,
+    "sha256": "a38f95287097e5ba56f88e58b835cde2cbd6498adb57022be6f986faafe8ffc2"
   },
   "macos": {
     "urls": [
-      "https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v70/Dusk-Launcher-mac.zip",
+      "https://github.com/zzzz-zzzz-zzzz-zzzz/dusk-releases/releases/download/v71/Dusk-Launcher-mac.zip",
       "https://zzzz-zzzz-zzzz-zzzz.github.io/dusk-releases/latest/Dusk-Launcher-mac.zip"
     ],
-    "size": 10033910,
-    "sha256": "f4449fa02cd851de70be73dfbcd886b459b99c14cd6a1439de241c4316c0b60f"
+    "size": 10034197,
+    "sha256": "a87cc34cd4d3ae2aaead96f9d81fd94f541f579bc3af61abd3463ba06e73ce5e"
   }
 }
